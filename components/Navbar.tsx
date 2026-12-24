@@ -8,10 +8,10 @@ const primaryLinks = [
   { label: "Our Story", href: "#story" },
   { label: "Details",   href: "#details" },
   { label: "Gallery",   href: "#gallery" },
+  { label: "Registry",  href: "/registry" },
 ];
 
 const moreLinks = [
-  { label: "Registry", href: "/registry" },
   { label: "Guide to Charlottesville", href: "/guide" },
   { label: "FAQ",      href: "/faq" },
 ];
@@ -137,7 +137,7 @@ export default function Navbar() {
         </a>
 
         {/* Desktop */}
-        <ul className="hidden md:flex items-center gap-8">
+        <ul className="hidden md:flex items-center gap-5 lg:gap-8">
           {primaryLinks.map((l) => (
             <li key={l.href}>
               <a href={resolveHref(l.href)} className="nav-link">
